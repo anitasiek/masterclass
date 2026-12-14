@@ -105,11 +105,11 @@ p{margin:0 0 1em}
 
 /* about */
 .about{background:linear-gradient(to bottom,var(--maroon) 0 72%,var(--lime) 72% 100%);padding:clamp(60px,8vw,110px) 0 clamp(40px,5vw,60px)}
-.hi{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;color:var(--bg);font-size:clamp(54px,11.5vw,150px);line-height:.9;text-align:center;margin:0 0 40px;letter-spacing:-.01em;text-transform:uppercase}
+.hi{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;color:var(--bg);font-size:clamp(30px,8.4vw,104px);line-height:.9;text-align:center;margin:0 0 40px;letter-spacing:-.01em;text-transform:uppercase}
 .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,4vw,48px);align-items:start}
 .about .photo{border-color:var(--lilac);transform:rotate(-4deg);margin-top:40px}
 .about .photo img{aspect-ratio:4/5;object-position:center 18%}
-.story{background:var(--bg);border:8px solid var(--lilac);padding:clamp(24px,3vw,40px);transform:rotate(1.6deg);box-shadow:0 22px 50px -22px rgba(0,0,0,.45)}
+.story{background:var(--bg);border:8px solid var(--lilac);padding:clamp(24px,3vw,40px);transform:rotate(var(--tilt,1.6deg));box-shadow:0 22px 50px -22px rgba(0,0,0,.45)}
 .story p{font-size:16.5px}
 .story p:last-child{margin:0}
 .story strong{color:var(--head)}
@@ -118,7 +118,7 @@ p{margin:0 0 1em}
 
 /* footer */
 footer{background:var(--maroon);color:#fff;padding:40px 0 0;overflow:hidden}
-.wordmark{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:clamp(60px,15.5vw,200px);line-height:.82;white-space:nowrap;display:flex;justify-content:space-between;margin:0 -1vw -0.12em;letter-spacing:-.01em}
+.wordmark{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:12.4vw;line-height:.82;white-space:nowrap;display:flex;justify-content:space-between;padding:0 2.5vw;margin:0 0 -0.1em;letter-spacing:-.01em}
 .wordmark span:first-child{color:var(--lilac)}
 .wordmark span:last-child{color:var(--orange)}
 
@@ -131,6 +131,7 @@ footer{background:var(--maroon);color:#fff;padding:40px 0 0;overflow:hidden}
   .note-card{min-height:0;padding-bottom:40px}
   .grid4{grid-template-columns:1fr}
   .about .photo{width:min(340px,85%);margin:0 auto}
+  .story{--tilt:.8deg}
 }
 </style>
 <!-- Meta Pixel Code -->
